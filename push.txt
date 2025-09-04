@@ -1,3 +1,6 @@
 git remote add origin https://github.com/boazelbom-creator/hellogit2.git
 git branch -M main
 git push -u origin main
+
+git config --global user.name "boazelbom-creator"
+git config --global user.email "boazelbom@gmail.com"
